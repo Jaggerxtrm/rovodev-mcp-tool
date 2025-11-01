@@ -1,0 +1,38 @@
+{
+  "name": "@jaggerxtrm/rovodev-mcp-tool",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for acli rovodev integration",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "rovodev-mcp-tool": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc && node dist/index.js",
+    "lint": "tsc --noEmit",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "rovodev",
+    "ai",
+    "model-context-protocol",
+    "acli",
+    "rovodev-cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "zod": "^3.25.76",
+    "zod-to-json-schema": "^3.24.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
